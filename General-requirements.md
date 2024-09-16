@@ -6,7 +6,7 @@
 
 4. You should write DAO CRUD methods for the entities. The DAO methods should be implemented using JPA. You will also need to implement a service layer that uses the DAO methods.
 
-          ![image](https://github.com/user-attachments/assets/00326e48-e1e2-46a9-a22d-80487c97f40b)
+![image](https://github.com/user-attachments/assets/00326e48-e1e2-46a9-a22d-80487c97f40b)
 
 
 5. You should write enough tests to cover the functionality of the backend. The tests should be written using JUnit and test containers.
