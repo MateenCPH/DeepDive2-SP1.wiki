@@ -1,5 +1,3 @@
-
-# Day 1
 Find a group to work with and [sign up on Moodle](https://cphbusiness.mrooms.net/mod/choicegroup/view.php?id=731119).
 
 Read the assignment carefully, and make sure you understand the requirements.
