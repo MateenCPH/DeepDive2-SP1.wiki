@@ -1,0 +1,1 @@
+Write tests for the DAO and service layer. Make sure to use JUnit and test containers.
